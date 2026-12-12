@@ -7,7 +7,7 @@ A simulated enterprise network infrastructure connecting three company locations
 The network was designed and implemented using Cisco Packet Tracer to provide secure communication, network segmentation, redundancy, and centralized services across multiple sites.
 
 ## Network Topology
-![Network Topology](Topology/Network-Topology.png)
+![Network Topology](Network-Topology.png)
 
 ## Technologies Implemented
 - VLANs and Trunking
